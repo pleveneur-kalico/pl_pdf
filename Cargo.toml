@@ -1,0 +1,27 @@
+[package]
+name = "plpdf"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "PLpdf — outils PDF en ligne de commande (split optimisé, et plus à venir)"
+license = "AGPL-3.0-only"
+repository = "https://github.com/TODO/PLpdf"
+
+[[bin]]
+name = "plpdf"
+path = "src/main.rs"
+
+[dependencies]
+mupdf = "0.8"
+clap = { version = "4", features = ["derive"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
+
+# Patch local : corrige le bug `max_align_t` du crate mupdf 0.8.0 sous MSVC
+# (voir vendor/mupdf/src/device/native.rs). Ne change rien d'autre.
+[patch.crates-io]
+mupdf = { path = "vendor/mupdf" }

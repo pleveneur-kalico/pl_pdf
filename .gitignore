@@ -1,0 +1,12 @@
+# Rust
+/target/
+**/*.rs.bk
+
+# libclang.dll local (extrait de l'installeur LLVM, voir scripts/build.ps1)
+/tools/libclang/
+
+# OS / éditeurs
+.vscode/
+.idea/
+*.swp
+Thumbs.db

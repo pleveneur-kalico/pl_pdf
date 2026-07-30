@@ -6,7 +6,7 @@
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/Rust-1.74+-orange.svg)](https://www.rust-lang.org)
-[![Build Status](https://img.shields.io/badge/build-Windows%20MSVC-0078D4?logo=windows)](https://github.com/TODO/PLpdf/actions)
+[![Build Status](https://img.shields.io/badge/build-Windows%20MSVC-0078D4?logo=windows)](https://github.com/pleveneur-kalico/pl_pdf/actions)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 **PLpdf** est une suite d'outils PDF en ligne de commande écrite en **Rust**,
@@ -44,7 +44,7 @@ reposant sur **MuPDF** (via le crate `mupdf`). Le projet est conçu pour être
 
 ```bash
 # Cloner le dépôt
-git clone https://github.com/TODO/PLpdf.git
+git clone https://github.com/pleveneur-kalico/pl_pdf.git
 cd PLpdf
 
 # Compiler (voir § Build pour les pré-requis)
